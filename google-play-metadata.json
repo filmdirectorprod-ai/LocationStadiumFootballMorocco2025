@@ -1,0 +1,47 @@
+{
+  "title": "The Location Stadium Football Morocco 2025",
+  "shortDescription": "Guide officiel des supporters pour la Coupe d'Afrique des Nations 2025 au Maroc",
+  "fullDescription": "🏆 APPLICATION OFFICIELLE CAN 2025 MAROC\n\nL'application indispensable pour tous les supporters de la Coupe d'Afrique des Nations 2025 organisée au Maroc !\n\n🎯 FONCTIONNALITÉS PRINCIPALES\n• Calendrier complet des matchs avec données officielles\n• Géolocalisation GPS pour rejoindre les stades facilement\n• Informations transport en temps réel (bus, tram, train ONCF)\n• Guide touristique intégré avec hôtels et restaurants\n• Système de pronostics communautaire avec classement\n• Réseau social pour partager votre expérience\n\n🗺️ LOCALISATION INTELLIGENTE\n• Calcul d'itinéraires optimaux vers les 6 stades hôtes\n• Stations de transport géolocalisées près des stades\n• Alertes circulation et perturbations en temps réel\n• Informations horaires actualisées des transports publics\n\n🏨 SERVICES TOURISTIQUES COMPLÈTS\n• Hôtels recommandés près de chaque stade\n• Restaurants avec spécialités marocaines authentiques\n• Fan zones officielles avec programmation culturelle\n• Guide de découverte du patrimoine marocain\n\n⚽ INFORMATIONS FOOTBALLISTIQUES\n• Données officielles des matchs CAN 2025\n• Statistiques détaillées des équipes et joueurs\n• Résultats en temps réel et commentaires\n• Historique des confrontations\n\n👥 COMMUNAUTÉ DES SUPPORTERS\n• Fil d'actualité pour partager vos moments\n• Commentaires et échanges entre passionnés\n• Partage de photos et vidéos des matchs\n• Support multilingue (français, arabe, anglais)\n\n🌍 COUVERTURE COMPLÈTE\n• Casablanca - Stade Mohammed V (67 000 places)\n• Rabat - Stade Prince Moulay Abdellah (53 000 places)\n• Tanger - Stade Ibn Batouta (65 000 places)\n• Fès - Stade de Fès (45 000 places)\n• Marrakech - Stade de Marrakech (20 000 places)\n• Agadir - Stade d'Agadir (25 000 places)\n\n🎨 INTERFACE MODERNE\n• Design inspiré des couleurs officielles CAN 2025\n• Animations fluides et transitions élégantes\n• Support RTL complet pour l'arabe\n• Interface adaptative et accessible\n\n📱 FONCTIONNALITÉS AVANCÉES\n• Notifications push personnalisées pour les matchs\n• Mode hors ligne avec cache intelligent\n• Authentification sécurisée via Gmail\n• Synchronisation automatique des données\n• Performance optimisée pour tous les appareils\n\n🇲🇦 EXPÉRIENCE MAROCAINE AUTHENTIQUE\n• Contenu culturel intégré\n• Informations pratiques pour les visiteurs internationaux\n• Support des équipes locales et africaines\n• Actualités locales et footballistiques\n\nTéléchargez l'application officielle et vivez la CAN 2025 au Maroc comme jamais auparavant !\n\n#CAN2025 #Maroc #Football #LocationStadium #CoupeAfrique",
+  "featureGraphic": "store-assets/feature-graphic.jpg",
+  "icon": "store-assets/icon.png",
+  "screenshots": [
+    "store-assets/screenshot1.jpg",
+    "store-assets/screenshot2.jpg",
+    "store-assets/screenshot3.jpg",
+    "store-assets/screenshot4.jpg",
+    "store-assets/screenshot5.jpg"
+  ],
+  "category": "SPORTS",
+  "contentRating": "Everyone",
+  "languages": ["fr", "ar", "en"],
+  "version": "1.0.0",
+  "versionCode": 1,
+  "minSdkVersion": 21,
+  "targetSdkVersion": 34,
+  "packageName": "ma.locationstadium.football2025",
+  "permissions": [
+    "ACCESS_FINE_LOCATION",
+    "ACCESS_COARSE_LOCATION",
+    "INTERNET",
+    "ACCESS_NETWORK_STATE",
+    "WAKE_LOCK",
+    "VIBRATE",
+    "RECEIVE_BOOT_COMPLETED",
+    "com.google.android.c2dm.permission.RECEIVE"
+  ],
+  "features": [
+    "android.hardware.location",
+    "android.hardware.location.gps",
+    "android.hardware.location.network"
+  ],
+  "developer": "Location Stadium Team",
+  "developerEmail": "contact@locationstadium.ma",
+  "developerWebsite": "https://locationstadium.ma",
+  "privacyPolicy": "https://locationstadium.ma/privacy",
+  "termsOfService": "https://locationstadium.ma/terms",
+  "distribution": "public",
+  "containsAds": false,
+  "inAppPurchases": false,
+  "price": "Free",
+  "keywords": "CAN 2025, Coupe d'Afrique, Maroc, football, stade, transport, tourisme, pronostics, supporters, Casablanca, Rabat, Tanger, Fès, Marrakech, Agadir, location, stadium, matchs, équipes, classement, social, communauté"
+}
